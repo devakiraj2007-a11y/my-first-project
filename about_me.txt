@@ -1,0 +1,9 @@
+My First GitHub Project
+
+Hello! My name is Devaki.
+I am studying B.Tech Artificial Intelligence and Data Science.
+
+This is my first repository created for practice.
+I am learning GitHub to improve my technical skills.
+
+Thank you!
